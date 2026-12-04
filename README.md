@@ -31,6 +31,8 @@ Switch to drawing mode from design mode
 ### STEP-6:
 1. Select the base view and position the model to project from base view 
 2. Select the projected view to generate orthographic projections
+3. <img width="1400" height="447" alt="Screenshot 2026-12-04 155405" src="https://github.com/user-attachments/assets/7ce77ddc-a1c0-4a2f-94c8-0f91c6ccbe19" />
+
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
